@@ -1,0 +1,104 @@
+body { 
+  font-family: Arial, sans-serif; 
+  background-color: #e9ecef; 
+  display: flex; 
+  justify-content: center; 
+  align-items: center; 
+  height: 100vh; 
+  margin: 0; 
+}
+
+.container { 
+  background: white; 
+  padding: 30px; 
+  border-radius: 12px; 
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1); 
+  width: 450px; 
+}
+
+h2 { 
+  text-align: center; 
+  color: #2b2d42; 
+  margin-top: 0; 
+}
+
+.input-group { 
+  display: flex; 
+  flex-direction: column; 
+  gap: 10px; 
+  margin-bottom: 15px; 
+}
+
+input { 
+  padding: 12px; 
+  border: 1px solid #ced4da; 
+  border-radius: 6px; 
+  font-size: 14px; 
+}
+
+button { 
+  padding: 12px; 
+  border: none; 
+  background: #4a4e69; 
+  color: white; 
+  border-radius: 6px; 
+  cursor: pointer; 
+  font-size: 16px; 
+  font-weight: bold; 
+}
+
+button:hover { 
+  background: #22223b; 
+}
+
+.counter-box { 
+  font-size: 16px; 
+  font-weight: bold; 
+  text-align: center; 
+  margin: 15px 0; 
+  color: #4a4e69; 
+}
+
+ul { 
+  list-style: none; 
+  padding: 0; 
+}
+
+li { 
+  background: #f8f9fa; 
+  padding: 12px; 
+  border: 1px solid #e9ecef; 
+  display: flex; 
+  justify-content: space-between; 
+  align-items: center; 
+  border-radius: 6px; 
+  margin-bottom: 8px; 
+}
+
+.book-info { 
+  flex: 1; 
+}
+
+.book-title { 
+  font-weight: bold; 
+  color: #2b2d42; 
+}
+
+.book-author { 
+  color: #6c757d; 
+  font-style: italic; 
+}
+
+.delete-btn { 
+  background: #e63946; 
+  color: white; 
+  border: none; 
+  padding: 6px 10px; 
+  border-radius: 4px; 
+  cursor: pointer; 
+  font-size: 12px; 
+}
+
+.delete-btn:hover { 
+  background: #c1121f; 
+}
